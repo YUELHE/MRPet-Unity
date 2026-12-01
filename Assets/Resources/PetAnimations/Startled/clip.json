@@ -1,0 +1,14 @@
+{
+  "frameWidth": 384,
+  "frameHeight": 216,
+  "columns": 5,
+  "rows": 9,
+  "frameCount": 54,
+  "fps": 12,
+  "referenceTop": 39,
+  "referenceBottom": 197,
+  "pages": [
+    "atlas_00",
+    "atlas_01"
+  ]
+}

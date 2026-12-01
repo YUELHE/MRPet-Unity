@@ -1,0 +1,1562 @@
+{
+  "schemaVersion": 2,
+  "sourceActionCount": 1040,
+  "avatars": [
+    {
+      "id": "dsh",
+      "name": "蓝毛小女仆",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.384573178721174,
+        "y": 0.25088807360819937,
+        "width": 0.21376277515723263,
+        "height": 0.36160610295830425
+      },
+      "body": {
+        "x": 0.3895440251572327,
+        "y": 0.6212730025623108,
+        "width": 0.20464819182389943,
+        "height": 0.2985237596086653
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.17,
+        "width": 0.26,
+        "height": 0.24
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ]
+        },
+        {
+          "slot": "Walk",
+          "actionId": "螃蟹走路",
+          "resource": "PetAnimations/Walk",
+          "tags": [
+            "sidestep",
+            "walk"
+          ]
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/Lifted",
+          "tags": [
+            "suspended"
+          ]
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "Wave",
+          "actionId": "点击回应-元气挥手",
+          "resource": "PetAnimations/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ]
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "点击回应-害羞惊讶",
+          "resource": "PetAnimations/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ]
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "点击回应-傲娇生气",
+          "resource": "PetAnimations/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ]
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "点击回应-开心跃动",
+          "resource": "PetAnimations/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ]
+        },
+        {
+          "slot": "BodyTicklish",
+          "actionId": "点击回应-挠痒咯咯笑",
+          "resource": "PetAnimations/BodyTicklish",
+          "tags": [
+            "giggle",
+            "laugh",
+            "tickle",
+            "wink"
+          ]
+        },
+        {
+          "slot": "Curious",
+          "actionId": "东张西望",
+          "resource": "PetAnimations/Curious",
+          "tags": [
+            "look_around"
+          ],
+          "idleWeight": 3
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ]
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/Step",
+          "tags": [
+            "step",
+            "walk"
+          ]
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3
+        },
+        {
+          "slot": "IdleDaze",
+          "actionId": "碎碎念-发呆碎碎念",
+          "resource": "PetAnimations/IdleDaze",
+          "tags": [
+            "daze",
+            "mutter"
+          ],
+          "idleWeight": 2
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2
+        }
+      ]
+    },
+    {
+      "id": "gpt",
+      "name": "GPT",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.3638544942348008,
+        "y": 0.09942056836710925,
+        "width": 0.23717570754716982,
+        "height": 0.37862508735150247
+      },
+      "body": {
+        "x": 0.3451094077568134,
+        "y": 0.48317027719543443,
+        "width": 0.30069116876310276,
+        "height": 0.4140897973445143
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.075,
+        "width": 0.26,
+        "height": 0.225
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/gpt/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ]
+        },
+        {
+          "slot": "Walk",
+          "actionId": "原地左转奔跑",
+          "resource": "PetAnimations/gpt/Walk",
+          "tags": [
+            "run",
+            "turn"
+          ]
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/gpt/Lifted",
+          "tags": [
+            "suspended"
+          ]
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/gpt/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "Wave",
+          "actionId": "元气挥手",
+          "resource": "PetAnimations/gpt/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ]
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "害羞惊讶",
+          "resource": "PetAnimations/gpt/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ]
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "傲娇生气",
+          "resource": "PetAnimations/gpt/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ]
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "开心跃动",
+          "resource": "PetAnimations/gpt/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ]
+        },
+        {
+          "slot": "BodyTicklish",
+          "actionId": "挠痒咯咯笑",
+          "resource": "PetAnimations/gpt/BodyTicklish",
+          "tags": [
+            "giggle",
+            "laugh",
+            "tickle",
+            "wink"
+          ]
+        },
+        {
+          "slot": "Curious",
+          "actionId": "东张西望",
+          "resource": "PetAnimations/gpt/Curious",
+          "tags": [
+            "look_around"
+          ],
+          "idleWeight": 3
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/gpt/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ]
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/gpt/Step",
+          "tags": [
+            "step",
+            "walk"
+          ]
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/gpt/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3
+        },
+        {
+          "slot": "IdleDaze",
+          "actionId": "发呆碎碎念",
+          "resource": "PetAnimations/gpt/IdleDaze",
+          "tags": [
+            "daze",
+            "mutter"
+          ],
+          "idleWeight": 2
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/gpt/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/gpt/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2
+        }
+      ]
+    },
+    {
+      "id": "dsh1",
+      "name": "蓝毛·新动作包",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.377145571278826,
+        "y": 0.1336769159096203,
+        "width": 0.2153187237945493,
+        "height": 0.39244118332168654
+      },
+      "body": {
+        "x": 0.3785377358490566,
+        "y": 0.5364983694386211,
+        "width": 0.2153187237945493,
+        "height": 0.33713312368972737
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.1,
+        "width": 0.26,
+        "height": 0.23
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "站着晃神打瞌睡",
+          "resource": "PetAnimations/dsh1/Idle",
+          "tags": [
+            "daze",
+            "doze",
+            "idle"
+          ]
+        },
+        {
+          "slot": "Walk",
+          "actionId": "走路",
+          "resource": "PetAnimations/dsh1/Walk",
+          "tags": [
+            "walk"
+          ]
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "踢踏舞",
+          "resource": "PetAnimations/dsh1/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "害羞捂脸偷看",
+          "resource": "PetAnimations/dsh1/HeadShy",
+          "tags": [
+            "blush",
+            "cover_face",
+            "peek",
+            "shy"
+          ]
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "生气鼓腮跺脚",
+          "resource": "PetAnimations/dsh1/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "stomp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.37337853773584906,
+        "y": 0.10888364779874214,
+        "width": 0.24743677935010477,
+        "height": 0.3629309340787328
+      },
+      "body": {
+        "x": 0.34794287211740044,
+        "y": 0.47446424411833216,
+        "width": 0.3039422824947589,
+        "height": 0.40665036105287683
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.1,
+        "width": 0.26,
+        "height": 0.23
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/claude/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ]
+        },
+        {
+          "slot": "Walk",
+          "actionId": "螃蟹走路",
+          "resource": "PetAnimations/claude/Walk",
+          "tags": [
+            "sidestep",
+            "walk"
+          ],
+          "audio": "PetAnimations/claude/Walk/action_audio"
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/claude/Lifted",
+          "tags": [
+            "suspended"
+          ],
+          "audio": "PetAnimations/claude/Lifted/action_audio"
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/claude/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "Wave",
+          "actionId": "点击回应-元气挥手",
+          "resource": "PetAnimations/claude/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ]
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "点击回应-害羞惊讶",
+          "resource": "PetAnimations/claude/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ],
+          "audio": "PetAnimations/claude/HeadShy/action_audio"
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "点击回应-傲娇生气",
+          "resource": "PetAnimations/claude/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ]
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "点击回应-开心跃动",
+          "resource": "PetAnimations/claude/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ]
+        },
+        {
+          "slot": "BodyTicklish",
+          "actionId": "点击回应-挠痒咯咯笑",
+          "resource": "PetAnimations/claude/BodyTicklish",
+          "tags": [
+            "giggle",
+            "laugh",
+            "tickle",
+            "wink"
+          ]
+        },
+        {
+          "slot": "Curious",
+          "actionId": "东张西望",
+          "resource": "PetAnimations/claude/Curious",
+          "tags": [
+            "look_around"
+          ],
+          "idleWeight": 3
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/claude/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ],
+          "audio": "PetAnimations/claude/Startled/action_audio"
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/claude/Step",
+          "tags": [
+            "step",
+            "walk"
+          ],
+          "audio": "PetAnimations/claude/Step/action_audio"
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/claude/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/claude/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/claude/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.3611766247379455,
+        "y": 0.0685272536687631,
+        "width": 0.2566660115303983,
+        "height": 0.39156766829722806
+      },
+      "body": {
+        "x": 0.33862355870020966,
+        "y": 0.4704315164220825,
+        "width": 0.32332612683438156,
+        "height": 0.4294636617749825
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.06,
+        "width": 0.26,
+        "height": 0.25
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/gemini/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ]
+        },
+        {
+          "slot": "Walk",
+          "actionId": "螃蟹走路",
+          "resource": "PetAnimations/gemini/Walk",
+          "tags": [
+            "sidestep",
+            "walk"
+          ],
+          "audio": "PetAnimations/gemini/Walk/action_audio"
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/gemini/Lifted",
+          "tags": [
+            "suspended"
+          ],
+          "audio": "PetAnimations/gemini/Lifted/action_audio"
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/gemini/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/gemini/IdleDance/action_audio"
+        },
+        {
+          "slot": "Wave",
+          "actionId": "点击回应-元气挥手",
+          "resource": "PetAnimations/gemini/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ],
+          "audio": "PetAnimations/gemini/Wave/action_audio"
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "点击回应-害羞惊讶",
+          "resource": "PetAnimations/gemini/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ],
+          "audio": "PetAnimations/gemini/HeadShy/action_audio"
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "点击回应-傲娇生气",
+          "resource": "PetAnimations/gemini/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ],
+          "audio": "PetAnimations/gemini/HeadAnnoyed/action_audio"
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "点击回应-开心跃动",
+          "resource": "PetAnimations/gemini/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ],
+          "audio": "PetAnimations/gemini/BodyHappy/action_audio"
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/gemini/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ],
+          "audio": "PetAnimations/gemini/Startled/action_audio"
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/gemini/Step",
+          "tags": [
+            "step",
+            "walk"
+          ],
+          "audio": "PetAnimations/gemini/Step/action_audio"
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/gemini/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/gemini/IdleHum/action_audio"
+        },
+        {
+          "slot": "IdleDaze",
+          "actionId": "碎碎念-发呆碎碎念",
+          "resource": "PetAnimations/gemini/IdleDaze",
+          "tags": [
+            "daze",
+            "mutter"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/gemini/IdleDaze/action_audio"
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/gemini/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/gemini/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/gemini/IdleStretch/action_audio"
+        }
+      ]
+    },
+    {
+      "id": "glm",
+      "name": "GLM",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.37,
+        "y": 0.1,
+        "width": 0.27,
+        "height": 0.38
+      },
+      "body": {
+        "x": 0.365,
+        "y": 0.495,
+        "width": 0.285,
+        "height": 0.415
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.1,
+        "width": 0.26,
+        "height": 0.23
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/glm/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ],
+          "audio": "PetAnimations/glm/Idle/action_audio"
+        },
+        {
+          "slot": "Walk",
+          "actionId": "原地左转奔跑",
+          "resource": "PetAnimations/glm/Walk",
+          "tags": [
+            "run",
+            "turn"
+          ],
+          "audio": "PetAnimations/glm/Walk/action_audio"
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/glm/Lifted",
+          "tags": [
+            "suspended"
+          ],
+          "audio": "PetAnimations/glm/Lifted/action_audio"
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/glm/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/glm/IdleDance/action_audio"
+        },
+        {
+          "slot": "Wave",
+          "actionId": "点击回应-元气挥手",
+          "resource": "PetAnimations/glm/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ],
+          "audio": "PetAnimations/glm/Wave/action_audio"
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "点击回应-害羞惊讶 v2",
+          "resource": "PetAnimations/glm/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ],
+          "audio": "PetAnimations/glm/HeadShy/action_audio"
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "点击回应-傲娇生气",
+          "resource": "PetAnimations/glm/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ],
+          "audio": "PetAnimations/glm/HeadAnnoyed/action_audio"
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "点击回应-开心跃动",
+          "resource": "PetAnimations/glm/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ],
+          "audio": "PetAnimations/glm/BodyHappy/action_audio"
+        },
+        {
+          "slot": "BodyTicklish",
+          "actionId": "点击回应-挠痒咯咯笑",
+          "resource": "PetAnimations/glm/BodyTicklish",
+          "tags": [
+            "giggle",
+            "laugh",
+            "tickle",
+            "wink"
+          ],
+          "audio": "PetAnimations/glm/BodyTicklish/action_audio"
+        },
+        {
+          "slot": "Curious",
+          "actionId": "东张西望",
+          "resource": "PetAnimations/glm/Curious",
+          "tags": [
+            "look_around"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/glm/Curious/action_audio"
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/glm/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ],
+          "audio": "PetAnimations/glm/Startled/action_audio"
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/glm/Step",
+          "tags": [
+            "step",
+            "walk"
+          ],
+          "audio": "PetAnimations/glm/Step/action_audio"
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/glm/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/glm/IdleHum/action_audio"
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/glm/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/glm/IdleSleep/action_audio"
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/glm/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/glm/IdleStretch/action_audio"
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.375,
+        "y": 0.115,
+        "width": 0.25,
+        "height": 0.385
+      },
+      "body": {
+        "x": 0.35,
+        "y": 0.505,
+        "width": 0.3,
+        "height": 0.375
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.11,
+        "width": 0.26,
+        "height": 0.23
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/grok/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ],
+          "audio": "PetAnimations/grok/Idle/action_audio"
+        },
+        {
+          "slot": "Walk",
+          "actionId": "原地左转奔跑",
+          "resource": "PetAnimations/grok/Walk",
+          "tags": [
+            "run",
+            "turn"
+          ],
+          "audio": "PetAnimations/grok/Walk/action_audio"
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/grok/Lifted",
+          "tags": [
+            "suspended"
+          ],
+          "audio": "PetAnimations/grok/Lifted/action_audio"
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/grok/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/grok/IdleDance/action_audio"
+        },
+        {
+          "slot": "Wave",
+          "actionId": "点击回应-元气挥手",
+          "resource": "PetAnimations/grok/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ],
+          "audio": "PetAnimations/grok/Wave/action_audio"
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "点击回应-害羞惊讶",
+          "resource": "PetAnimations/grok/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ],
+          "audio": "PetAnimations/grok/HeadShy/action_audio"
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "点击回应-傲娇生气",
+          "resource": "PetAnimations/grok/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ],
+          "audio": "PetAnimations/grok/HeadAnnoyed/action_audio"
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "点击回应-开心跃动",
+          "resource": "PetAnimations/grok/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ],
+          "audio": "PetAnimations/grok/BodyHappy/action_audio"
+        },
+        {
+          "slot": "BodyTicklish",
+          "actionId": "点击回应-挠痒咯咯笑",
+          "resource": "PetAnimations/grok/BodyTicklish",
+          "tags": [
+            "giggle",
+            "laugh",
+            "tickle",
+            "wink"
+          ],
+          "audio": "PetAnimations/grok/BodyTicklish/action_audio"
+        },
+        {
+          "slot": "Curious",
+          "actionId": "东张西望",
+          "resource": "PetAnimations/grok/Curious",
+          "tags": [
+            "look_around"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/grok/Curious/action_audio"
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/grok/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ],
+          "audio": "PetAnimations/grok/Startled/action_audio"
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/grok/Step",
+          "tags": [
+            "step",
+            "walk"
+          ],
+          "audio": "PetAnimations/grok/Step/action_audio"
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/grok/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/grok/IdleHum/action_audio"
+        },
+        {
+          "slot": "IdleDaze",
+          "actionId": "碎碎念-发呆碎碎念 v3",
+          "resource": "PetAnimations/grok/IdleDaze",
+          "tags": [
+            "daze",
+            "mutter"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/grok/IdleDaze/action_audio"
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/grok/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/grok/IdleSleep/action_audio"
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/grok/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/grok/IdleStretch/action_audio"
+        }
+      ]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.37,
+        "y": 0.085,
+        "width": 0.26,
+        "height": 0.4
+      },
+      "body": {
+        "x": 0.35,
+        "y": 0.49,
+        "width": 0.3,
+        "height": 0.41
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.08,
+        "width": 0.26,
+        "height": 0.23
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/kimi/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ],
+          "audio": "PetAnimations/kimi/Idle/action_audio"
+        },
+        {
+          "slot": "Walk",
+          "actionId": "原地左转奔跑",
+          "resource": "PetAnimations/kimi/Walk",
+          "tags": [
+            "run",
+            "turn"
+          ],
+          "audio": "PetAnimations/kimi/Walk/action_audio"
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/kimi/Lifted",
+          "tags": [
+            "suspended"
+          ],
+          "audio": "PetAnimations/kimi/Lifted/action_audio"
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/kimi/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/kimi/IdleDance/action_audio"
+        },
+        {
+          "slot": "Wave",
+          "actionId": "点击回应-元气挥手",
+          "resource": "PetAnimations/kimi/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ],
+          "audio": "PetAnimations/kimi/Wave/action_audio"
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "点击回应-害羞惊讶",
+          "resource": "PetAnimations/kimi/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ],
+          "audio": "PetAnimations/kimi/HeadShy/action_audio"
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "点击回应-傲娇生气",
+          "resource": "PetAnimations/kimi/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ],
+          "audio": "PetAnimations/kimi/HeadAnnoyed/action_audio"
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "点击回应-开心跃动",
+          "resource": "PetAnimations/kimi/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ],
+          "audio": "PetAnimations/kimi/BodyHappy/action_audio"
+        },
+        {
+          "slot": "BodyTicklish",
+          "actionId": "点击回应-挠痒咯咯笑",
+          "resource": "PetAnimations/kimi/BodyTicklish",
+          "tags": [
+            "giggle",
+            "laugh",
+            "tickle",
+            "wink"
+          ],
+          "audio": "PetAnimations/kimi/BodyTicklish/action_audio"
+        },
+        {
+          "slot": "Curious",
+          "actionId": "东张西望",
+          "resource": "PetAnimations/kimi/Curious",
+          "tags": [
+            "look_around"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/kimi/Curious/action_audio"
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/kimi/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ],
+          "audio": "PetAnimations/kimi/Startled/action_audio"
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/kimi/Step",
+          "tags": [
+            "step",
+            "walk"
+          ],
+          "audio": "PetAnimations/kimi/Step/action_audio"
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/kimi/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/kimi/IdleHum/action_audio"
+        },
+        {
+          "slot": "IdleDaze",
+          "actionId": "碎碎念-发呆碎碎念",
+          "resource": "PetAnimations/kimi/IdleDaze",
+          "tags": [
+            "daze",
+            "mutter"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/kimi/IdleDaze/action_audio"
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/kimi/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/kimi/IdleSleep/action_audio"
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/kimi/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/kimi/IdleStretch/action_audio"
+        }
+      ]
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "idleMinSeconds": 10,
+      "idleMaxSeconds": 10,
+      "head": {
+        "x": 0.37,
+        "y": 0.095,
+        "width": 0.26,
+        "height": 0.395
+      },
+      "body": {
+        "x": 0.355,
+        "y": 0.505,
+        "width": 0.29,
+        "height": 0.395
+      },
+      "hair": {
+        "x": 0.37,
+        "y": 0.09,
+        "width": 0.26,
+        "height": 0.23
+      },
+      "clips": [
+        {
+          "slot": "Idle",
+          "actionId": "待机呼吸休闲",
+          "resource": "PetAnimations/qwen/Idle",
+          "tags": [
+            "idle",
+            "relax"
+          ]
+        },
+        {
+          "slot": "Walk",
+          "actionId": "原地左转奔跑",
+          "resource": "PetAnimations/qwen/Walk",
+          "tags": [
+            "run",
+            "turn"
+          ],
+          "audio": "PetAnimations/qwen/Walk/action_audio"
+        },
+        {
+          "slot": "Lifted",
+          "actionId": "被鼠标拖拽悬空反馈",
+          "resource": "PetAnimations/qwen/Lifted",
+          "tags": [
+            "suspended"
+          ],
+          "audio": "PetAnimations/qwen/Lifted/action_audio"
+        },
+        {
+          "slot": "IdleDance",
+          "actionId": "可爱宅舞",
+          "resource": "PetAnimations/qwen/IdleDance",
+          "tags": [
+            "dance"
+          ],
+          "idleWeight": 1,
+          "audio": "PetAnimations/qwen/IdleDance/action_audio"
+        },
+        {
+          "slot": "Wave",
+          "actionId": "元气挥手",
+          "resource": "PetAnimations/qwen/Wave",
+          "tags": [
+            "happy",
+            "smile",
+            "wave"
+          ],
+          "audio": "PetAnimations/qwen/Wave/action_audio"
+        },
+        {
+          "slot": "HeadShy",
+          "actionId": "害羞惊讶",
+          "resource": "PetAnimations/qwen/HeadShy",
+          "tags": [
+            "blush",
+            "shy",
+            "surprised"
+          ],
+          "audio": "PetAnimations/qwen/HeadShy/action_audio"
+        },
+        {
+          "slot": "HeadAnnoyed",
+          "actionId": "傲娇生气",
+          "resource": "PetAnimations/qwen/HeadAnnoyed",
+          "tags": [
+            "angry",
+            "pout",
+            "sulk"
+          ]
+        },
+        {
+          "slot": "BodyHappy",
+          "actionId": "开心跃动",
+          "resource": "PetAnimations/qwen/BodyHappy",
+          "tags": [
+            "happy",
+            "hop",
+            "smile"
+          ],
+          "audio": "PetAnimations/qwen/BodyHappy/action_audio"
+        },
+        {
+          "slot": "BodyTicklish",
+          "actionId": "挠痒咯咯笑",
+          "resource": "PetAnimations/qwen/BodyTicklish",
+          "tags": [
+            "giggle",
+            "laugh",
+            "tickle",
+            "wink"
+          ],
+          "audio": "PetAnimations/qwen/BodyTicklish/action_audio"
+        },
+        {
+          "slot": "Curious",
+          "actionId": "东张西望",
+          "resource": "PetAnimations/qwen/Curious",
+          "tags": [
+            "look_around"
+          ],
+          "idleWeight": 3
+        },
+        {
+          "slot": "Startled",
+          "actionId": "被吓一跳",
+          "resource": "PetAnimations/qwen/Startled",
+          "tags": [
+            "jump",
+            "scared",
+            "startled"
+          ],
+          "audio": "PetAnimations/qwen/Startled/action_audio"
+        },
+        {
+          "slot": "Step",
+          "actionId": "原地漂浮踏步",
+          "resource": "PetAnimations/qwen/Step",
+          "tags": [
+            "step",
+            "walk"
+          ]
+        },
+        {
+          "slot": "IdleHum",
+          "actionId": "悠闲哼歌",
+          "resource": "PetAnimations/qwen/IdleHum",
+          "tags": [
+            "hum",
+            "relax",
+            "sing"
+          ],
+          "idleWeight": 3,
+          "audio": "PetAnimations/qwen/IdleHum/action_audio"
+        },
+        {
+          "slot": "IdleDaze",
+          "actionId": "碎碎念-发呆碎碎念",
+          "resource": "PetAnimations/qwen/IdleDaze",
+          "tags": [
+            "daze",
+            "mutter"
+          ],
+          "idleWeight": 2
+        },
+        {
+          "slot": "IdleSleep",
+          "actionId": "原地小憩沉眠",
+          "resource": "PetAnimations/qwen/IdleSleep",
+          "tags": [
+            "idle",
+            "sleep"
+          ],
+          "idleWeight": 1
+        },
+        {
+          "slot": "IdleStretch",
+          "actionId": "超大伸懒腰",
+          "resource": "PetAnimations/qwen/IdleStretch",
+          "tags": [
+            "relax",
+            "stretch"
+          ],
+          "idleWeight": 2,
+          "audio": "PetAnimations/qwen/IdleStretch/action_audio"
+        }
+      ]
+    }
+  ]
+}

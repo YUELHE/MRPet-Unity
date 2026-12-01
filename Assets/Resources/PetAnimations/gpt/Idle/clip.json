@@ -1,0 +1,20 @@
+{
+  "frameWidth": 640,
+  "frameHeight": 360,
+  "columns": 3,
+  "rows": 5,
+  "frameCount": 120,
+  "fps": 12,
+  "referenceTop": 29,
+  "referenceBottom": 334,
+  "pages": [
+    "atlas_00",
+    "atlas_01",
+    "atlas_02",
+    "atlas_03",
+    "atlas_04",
+    "atlas_05",
+    "atlas_06",
+    "atlas_07"
+  ]
+}
